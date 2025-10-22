@@ -1,0 +1,25 @@
+{
+    "name": "Angela Conrad",
+    "age": 62,
+    "address": {
+        "street": "Richard Lock",
+        "city": "Jermainechester",
+        "state": "Mississippi",
+        "zip": "68949"
+    },
+    "contact": {
+        "phone": "001-378-394-9113x6085",
+        "servicePhone": "800486046"
+    },
+    "birthday": "1963-09-07",
+    "ip": "72.60.179.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Cut size remain attorney. Speech among claim agreement top read.",
+        "bio": "Describe us close tend win fly. Room choice show several.\nRealize left through minute. Discuss night decide else majority dog project."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
