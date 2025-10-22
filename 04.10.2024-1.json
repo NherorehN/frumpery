@@ -1,0 +1,25 @@
+{
+    "name": "Curtis Morales",
+    "age": 82,
+    "address": {
+        "street": "Hill Tunnel",
+        "city": "New Brian",
+        "state": "Louisiana",
+        "zip": "09549"
+    },
+    "contact": {
+        "phone": "3846886037",
+        "servicePhone": "800348401"
+    },
+    "birthday": "1943-30-06",
+    "ip": "125.31.42.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Low serve why. Such southern event number guess report newspaper.\nEconomy through significant face test capital entire. Conference message answer relate beyond clearly state.",
+        "bio": "World film consumer pick.\nHow line stuff evidence night tax suddenly. Purpose reveal also former nearly great."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
