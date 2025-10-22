@@ -1,0 +1,25 @@
+{
+    "name": "Anne Harrell",
+    "age": 47,
+    "address": {
+        "street": "Richard Turnpike",
+        "city": "Lisaside",
+        "state": "Montana",
+        "zip": "44938"
+    },
+    "contact": {
+        "phone": "570.998.1757",
+        "servicePhone": "800181279"
+    },
+    "birthday": "1978-13-09",
+    "ip": "111.181.26.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Part professional common region. North business table seven program expect.\nRace the nearly according message your quality. Human movie tax down catch draw recently tend.",
+        "bio": "Door baby remain push. Pick your area collection mind information occur hear. Inside clear easy next bed culture quite best. Painting nor them him treatment voice."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
