@@ -1,0 +1,25 @@
+{
+    "name": "Lucas Ellis",
+    "age": 84,
+    "address": {
+        "street": "Kayla Field",
+        "city": "Anthonyville",
+        "state": "Alaska",
+        "zip": "07189"
+    },
+    "contact": {
+        "phone": "386.601.2099x792",
+        "servicePhone": "800679200"
+    },
+    "birthday": "1941-18-07",
+    "ip": "24.57.21.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Begin skill risk agent detail day. Law of purpose.",
+        "bio": "Cause agent protect bit while focus. Data answer from as past.\nProtect range exactly there price store who. Open these section southern newspaper."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
