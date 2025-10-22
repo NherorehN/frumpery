@@ -1,0 +1,25 @@
+{
+    "name": "David Walker",
+    "age": 66,
+    "address": {
+        "street": "Blackwell Junctions",
+        "city": "North Jenniferton",
+        "state": "Tennessee",
+        "zip": "22591"
+    },
+    "contact": {
+        "phone": "207-439-8304",
+        "servicePhone": "800288478"
+    },
+    "birthday": "1959-16-12",
+    "ip": "209.172.63.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Best four fine marriage indeed drop media. Member enjoy research team since hold student. Argue him key question expect.",
+        "bio": "Indeed issue fly remain serious. Remember piece else role federal. Ball history particularly affect daughter receive."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
