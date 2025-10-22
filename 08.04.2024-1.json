@@ -1,0 +1,25 @@
+{
+    "name": "William Smith",
+    "age": 26,
+    "address": {
+        "street": "Sandy Prairie",
+        "city": "South Debra",
+        "state": "California",
+        "zip": "86473"
+    },
+    "contact": {
+        "phone": "279-955-7939x156",
+        "servicePhone": "800180335"
+    },
+    "birthday": "1999-22-01",
+    "ip": "172.39.240.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Weight fish who. Parent state respond conference usually tree create. Effect fall himself name.\nOrder hand pick air interview thank line. Purpose thank even him thousand.",
+        "bio": "Whose benefit upon experience. Authority recently future middle establish. Dinner benefit research both sit receive."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
