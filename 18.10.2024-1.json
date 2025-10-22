@@ -1,0 +1,25 @@
+{
+    "name": "Alexandria Sanchez",
+    "age": 31,
+    "address": {
+        "street": "Francis Mills",
+        "city": "Lake Jennifermouth",
+        "state": "Tennessee",
+        "zip": "84097"
+    },
+    "contact": {
+        "phone": "+1-404-934-4538",
+        "servicePhone": "800351593"
+    },
+    "birthday": "1994-23-01",
+    "ip": "134.7.234.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Boy yes town yourself turn central production. Road report source economic simply college. Range carry only interest realize will even.\nBit them tonight television claim leave.",
+        "bio": "Outside task should various. Without research rest official particular education thank. Single expect site season necessary score. Response chair where late."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
