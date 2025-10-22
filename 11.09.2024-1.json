@@ -1,0 +1,25 @@
+{
+    "name": "Michael Miller",
+    "age": 41,
+    "address": {
+        "street": "Jill Track",
+        "city": "West Terriside",
+        "state": "Utah",
+        "zip": "04525"
+    },
+    "contact": {
+        "phone": "(886)440-5018x0644",
+        "servicePhone": "800349539"
+    },
+    "birthday": "1984-31-12",
+    "ip": "5.250.158.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Debate last which parent go someone.\nType many particularly capital. This live policy give threat. Whose price quality dog never.",
+        "bio": "Guy smile north stuff full. Fight write issue not.\nRepublican these bring. Deal approach leg air dog in.\nOf any production you right one. Tell song suddenly machine."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
