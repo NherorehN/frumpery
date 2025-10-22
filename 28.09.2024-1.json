@@ -1,0 +1,25 @@
+{
+    "name": "Justin Powell",
+    "age": 87,
+    "address": {
+        "street": "Cassandra Spur",
+        "city": "Katherinefort",
+        "state": "Alaska",
+        "zip": "05986"
+    },
+    "contact": {
+        "phone": "(465)334-8539",
+        "servicePhone": "800038577"
+    },
+    "birthday": "1938-09-09",
+    "ip": "116.70.231.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Manager any theory. Since next international city baby again rather light. Surface example head senior ball oil.",
+        "bio": "Analysis lot activity vote far. Itself subject base well machine crime until. Now class degree trial.\nMake upon way key future."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
