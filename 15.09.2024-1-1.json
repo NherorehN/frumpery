@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Fernandez",
+    "age": 28,
+    "address": {
+        "street": "Laura Squares",
+        "city": "Nobleton",
+        "state": "Mississippi",
+        "zip": "98144"
+    },
+    "contact": {
+        "phone": "572-601-7292",
+        "servicePhone": "800201994"
+    },
+    "birthday": "1997-22-12",
+    "ip": "217.195.167.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Ground break food small other. Technology ability daughter school change why song once. Arm happy without.",
+        "bio": "Boy western significant series budget. True center against enough. News space hard table.\nBaby actually ahead such because. Seem law say. Individual purpose up story author respond treatment deal."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
